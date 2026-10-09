@@ -74,7 +74,7 @@
         "type": "direct",
         "config": {
           "binary": "opencode",
-          "version": "1.17.8"
+          "version": "1.18.35"
           // "instanceHost": "127.0.0.1"  // Hostname to reach spawned instances (default: "127.0.0.1")
           // Per-conversation opencode data-dir (session persistence across restarts/migration).
           // Omit for opencode defaults (ephemeral sessions). One subdirectory per conversation
@@ -90,7 +90,7 @@
         "id": "opencode-docker",
         "type": "docker",
         "config": {
-          "image": "ghcr.io/anomalyco/opencode:1.17.8"
+          "image": "ghcr.io/anomalyco/opencode:1.18.35"
           // "instanceHost": "127.0.0.1"  // Hostname to reach spawned instances (default: "127.0.0.1")
           // "networkMode": "bridge"       // Docker network mode: "host", "bridge", or custom network name
           // "containerUser": "1000:1000"  // Match the host uid:gid for writable Linux bind mounts
@@ -109,7 +109,7 @@
       //   "id": "opencode-k8s",
       //   "type": "kubernetes",
       //   "config": {
-      //     "image": "ghcr.io/anomalyco/opencode:1.17.8",
+      //     "image": "ghcr.io/anomalyco/opencode:1.18.35",
       //     "namespace": "ao-instances",
       //     "sessionMode": "xdg",
       //     "pvcStorage": "10Gi"

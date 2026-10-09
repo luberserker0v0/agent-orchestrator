@@ -43,7 +43,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     env:
-      AO_TEST_DOCKER_IMAGE: ghcr.io/anomalyco/opencode:1.17.8
+      AO_TEST_DOCKER_IMAGE: ghcr.io/anomalyco/opencode:1.18.35
 
     steps:
       - name: Checkout

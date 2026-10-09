@@ -4,7 +4,7 @@ services:
       context: .
       args:
         # Must match orchestrator.runtimes[].config.version in config/agentorchestrator.json
-        OPENCODE_VERSION: ${OPENCODE_VERSION:-1.17.8}
+        OPENCODE_VERSION: ${OPENCODE_VERSION:-1.18.35}
     image: agent-orchestrator:latest
     container_name: agent-orchestrator
     ports:

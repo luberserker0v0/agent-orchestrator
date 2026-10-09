@@ -88,7 +88,7 @@ the same value in `agentorchestrator.json`:
         "type": "direct",
         "config": {
           "binary": "opencode",
-          "version": "1.17.8",
+          "version": "1.18.35",
           "sessionStorage": {
             "sharedRoot": "/data/workspace/.ao-sessions",
             "mode": "xdg"

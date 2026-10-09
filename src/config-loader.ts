@@ -66,7 +66,7 @@ export interface DockerLoggingConfig {
 }
 
 export interface DockerRuntimeConfig {
-  /** Docker image to pull and run (e.g. `ghcr.io/anomalyco/opencode:1.17.8`) */
+  /** Docker image to pull and run (e.g. `ghcr.io/anomalyco/opencode:1.18.35`) */
   image: string;
   /** Hostname used to reach the spawned instance (default: `127.0.0.1`) */
   instanceHost?: string;
@@ -85,7 +85,7 @@ export interface DockerRuntimeConfig {
 }
 
 export interface KubernetesRuntimeConfig {
-  /** Container image running `opencode serve` (e.g. `ghcr.io/anomalyco/opencode:1.17.8`) */
+  /** Container image running `opencode serve` (e.g. `ghcr.io/anomalyco/opencode:1.18.35`) */
   image: string;
   /** Namespace for instance Pods/Services. Default 'ao-instances'. */
   namespace?: string;
@@ -702,7 +702,7 @@ export function defaultConfig(): AgentOrchestratorConfig {
       idleSweepIntervalMs: 60000,
       portRange: { start: 30000, end: 30100, allowDynamicFallback: true },
       defaultAgentType: 'opencode-direct',
-      runtimes: [{ id: 'opencode-direct', type: 'direct', config: { binary: 'opencode', version: '1.17.8' } }],
+      runtimes: [{ id: 'opencode-direct', type: 'direct', config: { binary: 'opencode', version: '1.18.35' } }],
       healthCheck: { retries: 10, intervalMs: 500, clientTimeoutMs: 5000 },
       sse: { enabled: true, reconnectMaxAttempts: 10, reconnectBaseMs: 1000, filterHeartbeat: true },
     },

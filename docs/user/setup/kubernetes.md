@@ -72,7 +72,7 @@ following content. Replace the API key and choose a unique, stable owner ID:
         "id": "opencode-k8s",
         "type": "kubernetes",
         "config": {
-          "image": "ghcr.io/anomalyco/opencode:1.17.8",
+          "image": "ghcr.io/anomalyco/opencode:1.18.35",
           "namespace": "ao-instances",
           "sessionMode": "xdg",
           "pvcStorage": "10Gi",

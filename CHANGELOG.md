@@ -21,6 +21,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - build(npm): include Kubernetes templates and a Kubernetes configuration example in the published package
 
 ### Fixed
+- fix(runtime): update the pinned OpenCode runtime to 1.18.35 for current free-tier compatibility
 - fix(docker): support an explicit container user and home so Linux bind-mounted workspaces remain deletable
 - test(ci): make the Docker lifecycle gate deterministic without external model credentials
 - test(kubernetes): allocate an isolated ephemeral port for runtime timeout coverage

@@ -52,7 +52,7 @@ describe('process file logging', () => {
         runtimes: [{
           id: 'opencode-direct',
           type: 'direct',
-          config: { binary: 'opencode', version: '1.17.8' },
+          config: { binary: 'opencode', version: '1.18.35' },
         }],
         healthCheck: { retries: 1, intervalMs: 10, clientTimeoutMs: 100 },
         sse: { enabled: false, reconnectMaxAttempts: 1, reconnectBaseMs: 10, filterHeartbeat: true },

@@ -24,8 +24,8 @@ function makeConfig(runtimes: Array<{ id: string; type: string; config: Record<s
 
 describe('getRuntimeVersion', () => {
   it('returns version for direct runtime', () => {
-    const config = makeConfig([{ id: 'rt1', type: 'direct', config: { binary: 'opencode', version: '1.17.8' } }]);
-    expect(getRuntimeVersion(config, 'rt1')).toBe('1.17.8');
+    const config = makeConfig([{ id: 'rt1', type: 'direct', config: { binary: 'opencode', version: '1.18.35' } }]);
+    expect(getRuntimeVersion(config, 'rt1')).toBe('1.18.35');
   });
 
   it('returns undefined for direct runtime without version', () => {
@@ -34,8 +34,8 @@ describe('getRuntimeVersion', () => {
   });
 
   it('returns version from docker image tag', () => {
-    const config = makeConfig([{ id: 'docker-rt', type: 'docker', config: { image: 'ghcr.io/anomalyco/opencode:1.17.8' } }]);
-    expect(getRuntimeVersion(config, 'docker-rt')).toBe('1.17.8');
+    const config = makeConfig([{ id: 'docker-rt', type: 'docker', config: { image: 'ghcr.io/anomalyco/opencode:1.18.35' } }]);
+    expect(getRuntimeVersion(config, 'docker-rt')).toBe('1.18.35');
   });
 
   it('returns undefined for docker image without tag', () => {
@@ -65,14 +65,14 @@ describe('getRuntimeEntry', () => {
 
 describe('opencodeDownloadUrl', () => {
   it('generates correct URL for x64', () => {
-    expect(opencodeDownloadUrl('1.17.8', 'x64')).toBe(
-      'https://github.com/anomalyco/opencode/releases/download/v1.17.8/opencode-linux-x64-musl.tar.gz',
+    expect(opencodeDownloadUrl('1.18.35', 'x64')).toBe(
+      'https://github.com/anomalyco/opencode/releases/download/v1.18.35/opencode-linux-x64-musl.tar.gz',
     );
   });
 
   it('generates correct URL for arm64', () => {
-    expect(opencodeDownloadUrl('1.17.8', 'arm64')).toBe(
-      'https://github.com/anomalyco/opencode/releases/download/v1.17.8/opencode-linux-arm64-musl.tar.gz',
+    expect(opencodeDownloadUrl('1.18.35', 'arm64')).toBe(
+      'https://github.com/anomalyco/opencode/releases/download/v1.18.35/opencode-linux-arm64-musl.tar.gz',
     );
   });
 
@@ -84,9 +84,7 @@ describe('opencodeDownloadUrl', () => {
 });
 
 describe('getDefaultDirectVersion', () => {
-  it('returns a non-empty string', () => {
-    const version = getDefaultDirectVersion();
-    expect(version).toBeTruthy();
-    expect(typeof version).toBe('string');
+  it('returns the supported pinned OpenCode version', () => {
+    expect(getDefaultDirectVersion()).toBe('1.18.35');
   });
 });

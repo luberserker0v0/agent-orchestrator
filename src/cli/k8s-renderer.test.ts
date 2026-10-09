@@ -9,7 +9,7 @@ function options(overrides: Partial<K8sRenderOptions> = {}): K8sRenderOptions {
   config.orchestrator.runtimes = [{
     id: 'opencode-k8s',
     type: 'kubernetes',
-    config: { image: 'ghcr.io/anomalyco/opencode:1.17.8' },
+    config: { image: 'ghcr.io/anomalyco/opencode:1.18.35' },
   }];
   return {
     namespace: 'ao-test',

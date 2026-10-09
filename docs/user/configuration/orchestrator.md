@@ -39,7 +39,7 @@ Spawns OpenCode as a child process.
   "type": "direct",
   "config": {
     "binary": "opencode",
-    "version": "1.17.8",
+    "version": "1.18.35",
     "instanceHost": "127.0.0.1"
   }
 }
@@ -60,7 +60,7 @@ Spawns OpenCode in a Docker container.
   "id": "opencode-docker",
   "type": "docker",
   "config": {
-    "image": "ghcr.io/anomalyco/opencode:1.17.8",
+    "image": "ghcr.io/anomalyco/opencode:1.18.35",
     "instanceHost": "127.0.0.1",
     "networkMode": "host",
     "containerUser": "1000:1000"
@@ -81,8 +81,8 @@ Spawns OpenCode in a Docker container.
 ```jsonc
 {
   "runtimes": [
-    { "id": "opencode-direct", "type": "direct", "config": { "binary": "opencode", "version": "1.17.8" } },
-    { "id": "opencode-docker", "type": "docker", "config": { "image": "ghcr.io/anomalyco/opencode:1.17.8" } }
+    { "id": "opencode-direct", "type": "direct", "config": { "binary": "opencode", "version": "1.18.35" } },
+    { "id": "opencode-docker", "type": "docker", "config": { "image": "ghcr.io/anomalyco/opencode:1.18.35" } }
   ]
 }
 ```

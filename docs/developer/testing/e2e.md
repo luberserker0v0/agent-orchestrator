@@ -194,7 +194,7 @@ docker exec -it <container-name> sh
 ## CI Behavior
 
 - GitHub Actions runs the credential-free Docker lifecycle suite with
-  `ghcr.io/anomalyco/opencode:1.17.8`. It verifies container creation, health,
+  `ghcr.io/anomalyco/opencode:1.18.35`. It verifies container creation, health,
   port/auth configuration, stop/restart persistence, and explicit deletion.
 - The full `npm run test:e2e:docker` suite also sends real model messages and
   therefore requires the provider configured in `src/test-fixtures/opencode.example.json`.

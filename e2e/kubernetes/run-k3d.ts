@@ -12,7 +12,7 @@ const clusterName = `ao-xnode-${suffix}`;
 const contextName = `k3d-${clusterName}`;
 const sharedVolume = `ao-e2e-shared-${suffix}`;
 const orchestratorImage = `agent-orchestrator:e2e-${suffix}`;
-const opencodeSourceImage = process.env.K3D_E2E_OPENCODE_IMAGE ?? 'ghcr.io/anomalyco/opencode:1.17.8';
+const opencodeSourceImage = process.env.K3D_E2E_OPENCODE_IMAGE ?? 'ghcr.io/anomalyco/opencode:1.18.35';
 const opencodeImage = `opencode:e2e-${suffix}`;
 const k3sImage = process.env.K3D_E2E_K3S_IMAGE ?? 'rancher/k3s:v1.31.5-k3s1';
 const reconcileIntervalMs = 1_000;
@@ -293,7 +293,7 @@ async function prepareCluster(): Promise<{ sourceNode: string; targetNode: strin
   const opencodeDockerfile = join(tempDirectory, 'Dockerfile.opencode');
   await writeFile(
     opencodeDockerfile,
-    'ARG SOURCE_IMAGE=ghcr.io/anomalyco/opencode:1.17.8\nFROM ${SOURCE_IMAGE}\n',
+    'ARG SOURCE_IMAGE=ghcr.io/anomalyco/opencode:1.18.35\nFROM ${SOURCE_IMAGE}\n',
     { encoding: 'utf8' },
   );
   await run('docker', [

@@ -301,12 +301,12 @@ The `orchestrator` section in `config/agentorchestrator.json` controls instance 
 | `portRange.start` | integer | 30000 | First port in the dynamic allocation range |
 | `portRange.end` | integer | 30100 | Last port in the dynamic allocation range |
 | `defaultAgentType` | string | 'opencode-direct' | Default agent type — must match the `id` of one runtime entry in `runtimes[]` |
-| `runtimes` | array | `[{ id: 'opencode-direct', type: 'direct', config: { binary: 'opencode', version: '1.17.8' } }]` | Array of runtime entries. Each entry has `id`, `type` (`direct`, `docker`, or `kubernetes`), and `config` |
+| `runtimes` | array | `[{ id: 'opencode-direct', type: 'direct', config: { binary: 'opencode', version: '1.18.35' } }]` | Array of runtime entries. Each entry has `id`, `type` (`direct`, `docker`, or `kubernetes`), and `config` |
 | `runtimes[].config.binary` | string | `opencode` | OpenCode CLI command or absolute path |
 | `runtimes[].config.version` | string | (optional) | OpenCode version (used by the version registry) |
 | `runtimes[].config.instanceHost` | string | `'127.0.0.1'` | Hostname used to reach started OpenCode instances (per-runtime, useful for remote Docker hosts) |
 | `runtimes[].config.sessionStorage` | object | (none) | Per-conversation opencode data-dir: `{ sharedRoot, mode?: 'xdg' \| 'sqlite' }`. One subdirectory per conversation id; required for session resume across restarts/migration |
-| `runtimes[].config.docker.image` | string | (required for docker) | Docker image name (e.g. `ghcr.io/anomalyco/opencode:1.17.8`) |
+| `runtimes[].config.docker.image` | string | (required for docker) | Docker image name (e.g. `ghcr.io/anomalyco/opencode:1.18.35`) |
 | `runtimes[].config.docker.networkMode` | string | (none) | Docker network mode (`host`, `bridge`, or custom network name). When `host`, port mapping is skipped. |
 | `runtimes[].config.docker.containerUser` | string | (image default) | Optional Docker user or `uid:gid`; match the AO uid:gid on Linux to keep bind-mounted workspaces removable. |
 | `runtimes[].config.docker.containerHome` | string | `/tmp/agentorchestrator-home` with `containerUser` | Writable HOME inside the spawned container. |
@@ -452,7 +452,7 @@ docker run -p 8080:8080 agent-orchestrator
 - Triggered on `push`/`PR` to `main`/`master`
 - **Node.js**: 24.x
 - **Main job**: `npm ci` → `npm run preflight` → dependency audit → coverage → upload coverage artifact
-- **Docker E2E job**: pull pinned OpenCode `1.17.8` image → `npm run test:e2e:docker:ci`
+- **Docker E2E job**: pull pinned OpenCode `1.18.35` image → `npm run test:e2e:docker:ci`
 
 - **Dependabot**: Quarterly updates for npm (grouped dev dependencies, including `@vitest/*` scoped packages) and GitHub Actions (`.github/dependabot.yml`)
 

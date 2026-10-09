@@ -7,14 +7,14 @@ for development and trusted single-host deployments.
 ## 1. Prerequisites
 
 - Node.js 24 or newer and npm 10 or newer.
-- OpenCode installed on the same host. The pinned example runtime is `1.17.8`.
+- OpenCode installed on the same host. The pinned example runtime is `1.18.35`.
 - A free local TCP port (this guide uses `8080`).
 
 Install and verify the two CLIs:
 
 ```bash
 npm install -g @luberserker0v0/agent-orchestrator
-npm install -g opencode-ai@1.17.8
+npm install -g opencode-ai@1.18.35
 node --version
 aor --version
 opencode --version
@@ -90,7 +90,7 @@ Replace `REPLACE_WITH_A_LONG_RANDOM_KEY` before starting the service:
         "type": "direct",
         "config": {
           "binary": "opencode",
-          "version": "1.17.8",
+          "version": "1.18.35",
           "sessionStorage": {
             "sharedRoot": "./sessions",
             "mode": "xdg"

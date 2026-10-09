@@ -14,7 +14,7 @@ Spawns OpenCode as a child process on the host machine.
   "type": "direct",
   "config": {
     "binary": "opencode",
-    "version": "1.17.8",
+    "version": "1.18.35",
     "instanceHost": "127.0.0.1"
   }
 }
@@ -23,7 +23,7 @@ Spawns OpenCode as a child process on the host machine.
 | Field | Type | Required | Default | Description |
 |-------|------|----------|---------|-------------|
 | `binary` | string | Yes | — | OpenCode CLI command or absolute path. |
-| `version` | string | No | — | Version hint (e.g., `"1.17.8"`). |
+| `version` | string | No | — | Version hint (e.g., `"1.18.35"`). |
 | `instanceHost` | string | No | `'127.0.0.1'` | Hostname for reaching the instance. |
 | `sessionStorage` | object | No | — | Managed per-conversation storage: `{ sharedRoot, mode?: "xdg" | "sqlite" }`. Required for Direct persistent-data cleanup. |
 
@@ -38,7 +38,7 @@ Spawns OpenCode in a Docker container.
   "id": "opencode-docker",
   "type": "docker",
   "config": {
-    "image": "ghcr.io/anomalyco/opencode:1.17.8",
+    "image": "ghcr.io/anomalyco/opencode:1.18.35",
     "instanceHost": "127.0.0.1",
     "networkMode": "host",
     "containerUser": "1000:1000",
@@ -51,7 +51,7 @@ Spawns OpenCode in a Docker container.
 
 | Field | Type | Required | Default | Description |
 |-------|------|----------|---------|-------------|
-| `image` | string | Yes | — | Docker image name (e.g., `ghcr.io/anomalyco/opencode:1.17.8`). |
+| `image` | string | Yes | — | Docker image name (e.g., `ghcr.io/anomalyco/opencode:1.18.35`). |
 | `instanceHost` | string | No | `'127.0.0.1'` | Hostname for reaching the instance. |
 | `networkMode` | string | No | — | Docker network mode. |
 | `containerUser` | string | No | Image default | Docker user or `uid:gid`. On Linux, match the AO host user when bind-mounted workspaces must remain host-writable. |
@@ -115,7 +115,7 @@ You can configure multiple runtimes and select per conversation:
     "defaultAgentType": "opencode-direct",
     "runtimes": [
       { "id": "opencode-direct", "type": "direct", "config": { "binary": "opencode" } },
-      { "id": "opencode-docker", "type": "docker", "config": { "image": "ghcr.io/anomalyco/opencode:1.17.8" } }
+      { "id": "opencode-docker", "type": "docker", "config": { "image": "ghcr.io/anomalyco/opencode:1.18.35" } }
     ]
   }
 }

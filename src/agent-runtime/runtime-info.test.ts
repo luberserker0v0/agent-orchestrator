@@ -28,7 +28,7 @@ function makeConfig(runtimes: Array<{ id: string; type: string; config: Record<s
 describe('RuntimeInfoProvider', () => {
   it('getRuntimeInfoList returns entries for all configured runtimes', () => {
     const config = makeConfig([
-      { id: 'rt1', type: 'direct', config: { binary: 'opencode', version: '1.17.8' } },
+      { id: 'rt1', type: 'direct', config: { binary: 'opencode', version: '1.18.35' } },
       { id: 'rt2', type: 'docker', config: { image: 'opencode:2.0.0' } },
     ]);
     const portPool = new PortPool(40000, 40100, false);
@@ -41,7 +41,7 @@ describe('RuntimeInfoProvider', () => {
     expect(list).toHaveLength(2);
     expect(list[0].id).toBe('rt1');
     expect(list[0].type).toBe('direct');
-    expect(list[0].version).toBe('1.17.8');
+    expect(list[0].version).toBe('1.18.35');
     expect(list[0].registered).toBe(false);
     expect(list[0].instanceCount).toBe(0);
 

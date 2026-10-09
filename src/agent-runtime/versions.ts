@@ -17,5 +17,5 @@ export function opencodeDownloadUrl(version: string, arch: 'x64' | 'arm64' = 'x6
 }
 
 export function getDefaultDirectVersion(): string {
-  return '1.17.8';
+  return '1.18.35';
 }
