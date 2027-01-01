@@ -55,7 +55,7 @@
     "@kubernetes/client-node": "^1.4.0",
     "adm-zip": "^0.6.1",
     "commander": "^15.0.0",
-    "cross-spawn": "^7.0.3",
+    "cross-spawn": "^8.0.0",
     "dotenv": "^18.0.2",
     "express": "^5.2.1",
     "jsonc-parser": "^3.3.1",
